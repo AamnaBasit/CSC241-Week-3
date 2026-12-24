@@ -1,0 +1,12 @@
+public class Demo
+{
+public static void main(String args[])
+{
+Pen pen1 = new Pen();
+pen1.colour = "blue";
+pen1.type = "gel";
+pen1.brand = "ORO";
+
+pen1.write();
+	}
+}
